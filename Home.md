@@ -1,28 +1,9 @@
-name: Sincronizar Wiki com a pasta docs
+# Wiki do Projeto Artifício — Engenharia de Software Seguro
 
-on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'docs/**'
-      - 'README.md'
-  workflow_dispatch: # permite disparar manualmente se quiser
+Bem-vindo à documentação oficial do repositório.
 
-permissions:
-  contents: write
+Esta Wiki é sincronizada automaticamente a partir da pasta `docs/` e do `README.md` do repositório principal.
 
-jobs:
-  sync-wiki:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout do Repositório
-        uses: actions/checkout@v4
-
-      - name: Sincronizar docs/ com a Wiki
-        uses: Decathlon/wiki-page-sync-action@v1.3.0
-        with:
-          source: docs
-          wiki_repo: https://github.com/cristianowa1150/Trabalho_final_eng_soft_seguro.wiki.git
-          commit_message: "docs(wiki): sincronização automática a partir de docs/"
-          token: ${{ secrets.GITHUB_TOKEN }}
+### Links Rápidos:
+- [Página Inicial (README)](https://github.com/cristianowa1150/Trabalho_final_eng_soft_seguro#readme)
+- [Navegação Online no GitHub Pages](https://cristianowa1150.github.io/Trabalho_final_eng_soft_seguro/)
