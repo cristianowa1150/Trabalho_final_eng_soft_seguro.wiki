@@ -9,7 +9,7 @@ Trabalho final desenvolvido para a disciplina de **Engenharia de Software Seguro
 
 ## Vídeo Final no YouTube
 
-[![Artifício](https://raw.githubusercontent.com/cristianowa1150/Trabalho_final_eng_soft_seguro/main/assets//artificio.jpg)](https://youtube.com)
+[![Artifício](assets/artificio.jpg)](https://youtube.com)
 
 ## 🌐 Navegação Online (GitHub Pages)
 
