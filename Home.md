@@ -10,7 +10,7 @@ Trabalho final desenvolvido para a disciplina de **Engenharia de Software Seguro
 ## Vídeo Final no YouTube
 
 <a href="https://www.youtube.com/watch?v=hQnJ1ffUymM" target="_blank" rel="noopener noreferrer">
-  <img src="https://raw.githubusercontent.com/cristianowa1150/Trabalho_final_eng_soft_seguro/main/assets/artificio.jpg" alt="Artifício" width="100%">
+  <img src="assets/artificio.jpg" alt="Artifício" width="100%">
 </a>
 
 ## Materiais da apresentação
